@@ -1,0 +1,20 @@
+{
+  "name": "hearsay",
+  "description": "The Hearsay tools for Claude Code.",
+  "owner": {
+    "name": "Hearsay"
+  },
+  "plugins": [
+    {
+      "name": "squeal",
+      "description": "Continuous validation for coding agents: test transitions at tool boundaries, honest status on demand.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hearsay-tools/squeal.git",
+        "path": "plugins/claude-code",
+        "ref": "squeal--v0.1.62",
+        "sha": "970a2cc2e8396b749cb1010c26dfceb72ab74bde"
+      }
+    }
+  ]
+}
