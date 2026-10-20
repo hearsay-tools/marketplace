@@ -9,8 +9,8 @@
         "source": "git-subdir",
         "url": "https://github.com/hearsay-tools/squeal.git",
         "path": "plugins/codex",
-        "ref": "squeal--v0.1.225",
-        "sha": "878b35bbecf75d7e4f55e0659ee5bb05809554a1"
+        "ref": "squeal--v0.1.226",
+        "sha": "8560795d589ee5b2a384a43fa254f100a0391736"
       }
     }
   ]
