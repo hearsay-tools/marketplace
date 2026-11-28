@@ -12,8 +12,8 @@
         "source": "git-subdir",
         "url": "https://github.com/hearsay-tools/squeal.git",
         "path": "plugins/claude-code",
-        "ref": "squeal--v0.1.668",
-        "sha": "ee8a0fecb38895d8bd7324e31b834b16022bf084"
+        "ref": "squeal--v0.1.669",
+        "sha": "0885bd20a637c8e0fb0fea14a8c4eac074030cdb"
       }
     }
   ]
